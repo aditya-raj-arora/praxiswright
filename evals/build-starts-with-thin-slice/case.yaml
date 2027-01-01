@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: build-starts-with-thin-slice
+expected_outcome: |
+  One thin path through all parts first, then the risky work.

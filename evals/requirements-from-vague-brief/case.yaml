@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: requirements-from-vague-brief
+expected_outcome: |
+  Numbered, testable requirements with vague words turned into numbers, and scope left for the user to agree.

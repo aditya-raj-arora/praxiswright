@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: security-checks-ownership
+expected_outcome: |
+  Finds that being logged in is not enough.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: data-prevents-double-booking
+expected_outcome: |
+  A schema where the database itself prevents overlaps.

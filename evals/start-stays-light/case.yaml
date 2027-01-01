@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: start-stays-light
+expected_outcome: |
+  Very little process: one short file, no formal documents.

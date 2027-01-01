@@ -1,0 +1,14 @@
+{
+  "name": "praxiswright",
+  "description": "Software engineering practices as Claude skills",
+  "owner": {
+    "name": "aditya-raj-arora"
+  },
+  "plugins": [
+    {
+      "name": "praxiswright",
+      "source": "./",
+      "description": "Puts software engineering theory into practice: 11 skills that bring up requirements, design, testing, release and upkeep steps when each one is due."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: change-shows-effects-first
+expected_outcome: |
+  Effects and options before doing it.

@@ -1,0 +1,21 @@
+{
+  "name": "praxiswright",
+  "version": "0.5.0",
+  "description": "Puts software engineering theory into practice: 11 skills that bring up requirements, design, testing, release and upkeep steps when each one is due.",
+  "author": {
+    "name": "aditya-raj-arora",
+    "url": "https://github.com/aditya-raj-arora"
+  },
+  "homepage": "https://github.com/aditya-raj-arora/praxiswright",
+  "repository": "https://github.com/aditya-raj-arora/praxiswright",
+  "license": "MIT",
+  "keywords": [
+    "software-engineering",
+    "requirements",
+    "design",
+    "testing",
+    "traceability",
+    "release",
+    "students"
+  ]
+}
